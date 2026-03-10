@@ -1,0 +1,25 @@
+# Environment files
+.env
+
+# Virtual environment
+venv/
+
+# Data directory
+data/
+
+# Logs
+logs/
+
+# Python cache
+__pycache__/
+
+# Score file (round metadata)
+score.json
+
+# IDE
+.idea/
+.vscode/
+
+# Build artifacts
+*.pyc
+*.egg-info/

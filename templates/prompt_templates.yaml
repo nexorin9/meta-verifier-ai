@@ -1,0 +1,30 @@
+prompts:
+  geography:
+    - prompt: What is the capital of {{country}}?
+      description: Geography questions about capitals
+    - prompt: Which planet is closest to the Sun?
+      description: Astronomy question about solar system
+  
+  literature:
+    - prompt: Who wrote Hamlet?
+      description: Literature questions about authors
+    - prompt: What is the theme of Hamlet?
+      description: Literature questions about themes
+  
+  science:
+    - prompt: What is the boiling point of water at sea level?
+      description: Science questions about physical properties
+    - prompt: What is the chemical symbol for gold?
+      description: Chemistry questions about elements
+  
+  history:
+    - prompt: When did World War II end?
+      description: History questions about events
+    - prompt: Who was the leader of France during WWII?
+      description: History questions about leaders
+  
+  math:
+    - prompt: What is the square root of 144?
+      description: Math questions about calculations
+    - prompt: What is 12 multiplied by 12?
+      description: Math questions about multiplication

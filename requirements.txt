@@ -1,0 +1,13 @@
+# Meta-Verifier AI Dependencies
+
+# LLM API clients
+openai>=1.0.0
+anthropic>=0.25.0
+
+# HuggingFace Transformers for SelfCheckGPT
+transformers>=4.35.0
+torch>=2.0.0
+
+# Web UI (optional)
+flask>=2.3.0
+flask-cors>=4.0.0
